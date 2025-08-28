@@ -1,0 +1,68 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs/
+*.log
+
+# Build output
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*.local
+.env.local
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Dependency directories
+apps/*/node_modules/
+packages/*/node_modules/
+
+# Frontend artifacts
+apps/frontend/.next/
+apps/frontend/.cache/
+apps/frontend/.turbo/
+apps/frontend/coverage/
+apps/frontend/dist/
+apps/frontend/build/
+
+# Backend artifacts
+apps/backend/dist/
+apps/backend/build/
+apps/backend/coverage/
+
+# Sass cache
+.sass-cache/
+*.sass-cache
+
+# Misc
+*.local
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Docker
+**/docker-compose.override.yml
+
+# TypeScript
+*.tsbuildinfo
+
+# FSD: ignore generated types
+**/types/scss.d.ts

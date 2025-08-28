@@ -1,0 +1,50 @@
+# Node modules
+node_modules
+apps/*/node_modules
+packages/*/node_modules
+
+# Build output
+dist
+build
+coverage
+apps/*/dist
+apps/*/build
+apps/*/coverage
+packages/*/dist
+packages/*/build
+packages/*/coverage
+
+# Vite/Next.js/Turbo/Cache
+.next
+.cache
+.turbo
+apps/frontend/.next
+apps/frontend/.cache
+apps/frontend/.turbo
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Sass cache
+.sass-cache
+*.sass-cache
+
+# Env files
+.env
+.env.*.local
+.env.local
+
+# Editor directories and files
+.idea
+.vscode
+*.swp
+
+# Log files
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# FSD: ignore generated types
+**/types/scss.d.ts
